@@ -7,6 +7,8 @@ __pycache__/
 *.so
 
 # Distribution / packaging
+.artifacts/
+.notebook/
 .Python
 build/
 develop-eggs/
